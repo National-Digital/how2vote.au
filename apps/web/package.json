@@ -38,7 +38,7 @@
     "sharp": "^0.35.5",
     "svelte": "^5.56.4",
     "svelte-check": "^4.7.2",
-    "terser": "^5.49.0",
+    "terser": "^5.51.3",
     "typescript": "^6.0.3",
     "vite": "^7.3.6",
     "vitest": "^4.1.11"
